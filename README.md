@@ -9,8 +9,8 @@
 ## The workflow
 
 1. **Scope:** Choose one important workflow and agree on what can be observed, what must keep running, and who owns the first response.
-2. **Observe:** A dedicated on-site security PC reads approved signals, such as system logs or mirrored traffic, without sitting inline. What it can see depends on the environment.
-3. **Respond:** If evidence is sufficient and one narrowly scoped action is already authorized and supported by an existing control, use that control. Otherwise notify the owner and leave systems unchanged.
+2. **Observe:** A dedicated on-site security PC reads approved signals, such as system logs or mirrored traffic, without sitting inline. The core includes a local security console where authorized staff can review events and approve nondelegated actions. A central approval server is not part of the base design.
+3. **Respond:** The local engine is designed to start the first response automatically when it is pre-authorized and supported. The agent investigates, decides and acts within the delegated scope. A human must approve actions outside that scope; if neither authority nor evidence is sufficient, notify and leave systems unchanged.
 4. **Verify:** Check the result separately and record both the action and any remaining unknowns. A request is not proof that an action took effect.
 
 Website monitoring is one use case, not the whole product. A dedicated VPS may add an external view of agreed reachable services; it is not sold on its own. SSB is designed to work alongside existing security tools and people, not replace them.

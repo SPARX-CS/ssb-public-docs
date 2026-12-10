@@ -11,4 +11,6 @@ A small team wants to notice unusual administrator exports without stopping ordi
 | Did the intended action take effect? | Verify independently. Record observation-to-confirmation time, the affected scope, and what remains unknown. |
 | Did ordinary work continue? | Check a fictional member sign-in and test order, then confirm recovery or rollback where relevant. |
 
+The first response can be carried out automatically by the local engine only when that action is delegated and supported. A human decision is required to expand the scope.
+
 The first proof is planned for an isolated environment with fictional records. No measured outcomes are claimed here. An export outside the observation scope might not be seen; a notification is not counted as prevention.
