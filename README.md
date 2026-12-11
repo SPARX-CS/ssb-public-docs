@@ -1,10 +1,14 @@
 # SSB by SPARX
 
-**An alert is only the beginning.** SSB is an on-site AI agent security system in MVP development in Japan. It is designed for small teams that need to decide what to protect, what they can do after an alert, and how to tell whether that action worked.
+**An alert is only the beginning.** SSB is an on-site security system being built in Japan. It uses an AI agent to support authorized incident response. It is designed for small teams that need to decide what to protect, what they can do after an alert, and how to tell whether that action worked.
 
 **Current stage:** The [project site](https://sparx-vps.com/ssb/) is live. The security product is in development, not a production deployment. The [Orynth project](https://www.orynth.dev/projects/ssb) is the listing, not a proof of product readiness.
 
 ![SSB workflow: agree on scope, detect a change, act with permission, and verify the result.](gallery/01-idea.jpg)
+
+## Why now
+
+Japan’s Personal Information Protection Commission handled **5,951 personal data breach and related incident reports** in July–September 2026. The figure measures reports handled, not confirmed cyberattacks. [Source: quarterly report, 25 November 2026](https://www.ppc.go.jp/files/pdf/261125quarter-report_roueihoukoku.pdf#page=1). The practical question for a team is what to do when an alert touches work that needs to keep running.
 
 ## The workflow
 
